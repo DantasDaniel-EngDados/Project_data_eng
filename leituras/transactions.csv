@@ -1,0 +1,35 @@
+transaction_id,customer_id,transaction_datetime,amount,merchant,transaction_type,channel,device_id,ip_address,city,state,status,has_chargeback,is_international
+tx0001,cust001,2026-05-01 09:12:34,49.90,Loja A,purchase,card,dev_A1,192.168.1.10,Sorocaba,SP,approved,false,false
+tx0002,cust002,2026-05-01 09:13:12,5.00,Cafe B,purchase,cash,dev_B2,192.168.1.11,Sorocaba,SP,declined,false,false
+tx0003,cust001,2026-05-01 09:14:02,1200.00,Loja C,transfer,bank_app,dev_A1,10.0.0.5,São Paulo,SP,approved,false,true
+tx0004,cust003,2026-05-01 09:15:30,15.75,Cafe B,purchase,card,dev_C3,172.16.0.8,Campinas,SP,declined,false,false
+tx0005,cust004,2026-05-01 09:16:05,250.00,Loja D,purchase,card,dev_D4,203.0.113.5,Curitiba,PR,approved,false,false
+tx0006,cust005,2026-05-01 09:16:45,1999.99,Loja E,purchase,card,dev_E5,198.51.100.7,Rio de Janeiro,RJ,approved,false,true
+tx0007,cust002,2026-05-01 09:17:20,3.50,Kiosk X,purchase,cash,dev_B2,192.168.1.11,Sorocaba,SP,approved,false,false
+tx0008,cust006,2026-05-01 09:18:10,0.00,Loja F,purchase,card,dev_F6,203.0.113.8,Belo Horizonte,MG,failed,false,false
+tx0009,cust007,2026-05-01 09:19:55,75.00,Loja G,purchase,card,dev_G7,198.51.100.9,Porto Alegre,RS,approved,false,false
+tx0010,cust008,2026-05-01 09:20:40,5000.00,Loja H,transfer,bank_app,dev_H8,200.100.50.10,Salvador,BA,approved,true,true
+tx0011,cust001,2026-05-01 09:21:05,49.90,Loja A,purchase,card,dev_A1,192.168.1.10,Sorocaba,SP,approved,false,false
+tx0012,cust009,2026-05-01 09:22:11,9.99,App Store,in-app,card,dev_I9,198.51.100.11,Recife,PE,declined,false,true
+tx0013,cust010,2026-05-01 09:23:33,15.00,Cafe B,purchase,card,dev_J10,172.16.0.9,Campinas,SP,approved,false,false
+tx0014,cust011,2026-05-01 09:24:02,999.00,Loja K,purchase,card,dev_K11,10.0.0.6,São Paulo,SP,approved,false,false
+tx0015,cust012,2026-05-01 09:25:47,49.00,Loja L,transfer,bank_app,dev_L12,192.0.2.4,Fortaleza,CE,approved,false,true
+tx0016,cust013,2026-05-01 09:27:10,5.00,Kiosk X,purchase,cash,dev_M13,203.0.113.9,Campina Grande,PB,approved,false,false
+tx0017,cust014,2026-05-01 09:28:55,230.00,Loja M,purchase,card,dev_N14,198.51.100.13,Florianópolis,SC,approved,false,false
+tx0018,cust015,2026-05-01 09:29:30,12000.00,Loja N,transfer,bank_app,dev_O15,203.0.113.10,Brasília,DF,approved,true,true
+tx0019,cust016,2026-05-01 09:30:05,1.50,Micro V,purchase,card,dev_P16,10.1.1.5,Manaus,AM,declined,false,false
+tx0020,cust017,2026-05-01 09:31:40,60.00,Loja O,purchase,card,dev_Q17,198.51.100.15,Vitória,ES,approved,false,false
+tx0021,cust018,2026-05-01 09:32:12,60.00,Loja O,purchase,card,dev_Q17,198.51.100.15,Vitória,ES,approved,false,false
+tx0022,cust019,2026-05-01 09:33:01,300.00,Loja P,purchase,card,dev_R18,192.0.2.5,João Pessoa,PB,approved,false,false
+tx0023,cust020,2026-05-01 09:33:30,300.00,Loja P,purchase,card,dev_R18,192.0.2.5,João Pessoa,PB,approved,false,false
+tx0024,cust021,2026-05-01 09:34:10,12.00,Cafe C,purchase,card,dev_S19,203.0.113.11,São José dos Campos,SP,approved,false,false
+tx0025,cust001,2026-05-01 09:34:55,500.00,Loja T,purchase,card,dev_T20,10.0.0.7,São Paulo,SP,approved,false,false
+tx0026,cust022,2026-05-01 09:35:40,7.50,Kiosk Y,purchase,cash,dev_U21,198.51.100.17,Cuiabá,MT,approved,false,false
+tx0027,cust023,2026-05-01 09:36:20,15.00,Cafe B,purchase,card,dev_V22,192.168.1.12,Sorocaba,SP,approved,false,false
+tx0028,cust024,2026-05-01 09:37:05,2500.00,Loja V,transfer,bank_app,dev_W23,203.0.113.12,Recife,PE,approved,true,true
+tx0029,cust025,2026-05-01 09:37:50,2.00,Kiosk Z,purchase,cash,dev_X24,198.51.100.18,Campina Grande,PB,approved,false,false
+tx0030,cust026,2026-05-01 09:38:30,85.00,Loja Z,purchase,card,dev_Y25,200.100.50.11,Campinas,SP,approved,false,false
+tx0031,cust027,2026-05-01 09:39:15,85.00,Loja Z,purchase,card,dev_Y25,200.100.50.11,Campinas,SP,approved,false,false
+tx0032,cust028,2026-05-01 09:40:00,600.00,Loja AA,purchase,card,dev_Z26,203.0.113.13,Fortaleza,CE,approved,false,false
+tx0033,cust029,2026-05-01 09:40:45,120.00,Loja AB,purchase,card,dev_A27,198.51.100.19,Porto Alegre,RS,approved,false,false
+tx0034,cust030,2026-05-01 09:41:30,15.00,Cafe B,purchase,card,dev_B2,192.168.1.11,Sorocaba,SP,approved,false,false
