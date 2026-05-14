@@ -11,7 +11,8 @@ RUN mkdir -p /mnt/leituras && \
     apt-get clean && rm -rf /var/lib/apt/lists/*
     
 COPY ./sql/ddl/01_raw_transactions.sql /opt/sql
-
+COPY ./sql/ddl/02_copy.sql /opt/sql
+COPY ./sql/clean_transactions.sql /opt/sql
 
 USER airflow
 

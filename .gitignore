@@ -7,5 +7,9 @@
 /terraform/terraform.tfvars
 
 /airflow/.env
+/airflow/config/
+/airflow/logs/
+/airflow/DAGs/__pycache__
+/airflow/DAGs/configPy.py
 
 /.venv
