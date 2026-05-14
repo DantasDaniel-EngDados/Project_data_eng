@@ -1,0 +1,146 @@
+transaction_id,customer_id,transaction_datetime,amount,merchant,transaction_type,channel,device_id,ip_address,city,state,status,has_chargeback,is_international
+btx0001,cust100,2026-05-10 08:00:01,49.90,Loja A,purchase,card,dev100,192.168.10.1,Sorocaba,SP,approved,false,false
+btx0002,cust101,2026-05-10 08:01:12,0.00,Cafe B,purchase,cash,dev101,192.168.10.2,Sorocaba,SP,declined,false,false
+btx0004,cust103,2026-05-10 08:03:45,-5.00,Kiosk X,purchase,cash,dev103,172.16.5.4,Campinas,SP,failed,false,false
+btx0005,cust104,2026-05-10 08:04:22,1200.00,Loja D,transfer,bank_app,dev104,203.0.113.1,Curitiba,PR,approved,false,true
+btx0006,cust105,2026-05-10 08:05:10,1999.99,Loja E,purchase,card,dev105,198.51.100.5,Rio de Janeiro,RJ,approved,false,true
+btx0007,cust106,2026-05-10 08:05:11,3.50,Kiosk X,purchase,cash,dev106,192.168.10.3,Sorocaba,SP,approved,false,false
+btx0008,cust107,2026-05-10 08:06:00,0.00,Loja F,purchase,card,dev107,203.0.113.2,Belo Horizonte,MG,failed,false,false
+btx0009,cust108,2026-05-10 08:07:22,75.00,Loja G,purchase,card,dev108,198.51.100.6,Porto Alegre,RS,approved,false,false
+btx0010,cust109,2026-05-10 08:08:05,5000.00,Loja H,transfer,bank_app,dev109,200.100.50.10,Salvador,BA,approved,true,true
+btx0011,cust100,2026-05-10 08:09:01,49.90,Loja A,purchase,card,dev100,192.168.10.1,Sorocaba,SP,approved,false,false
+btx0013,cust111,2026-05-10 08:10:45,15.00,Cafe B,purchase,card,dev111,172.16.5.5,Campinas,SP,approved,false,false
+btx0014,cust112,2026-05-10 08:11:30,999.00,Loja K,purchase,card,dev112,10.0.0.3,São Paulo,SP,approved,false,false
+btx0015,cust113,2026-05-10 08:12:00,49.00,Loja L,transfer,bank_app,dev113,192.0.2.4,Fortaleza,CE,approved,false,true
+btx0016,cust114,2026-05-10 08:12:25,5.00,Kiosk X,purchase,cash,dev114,203.0.113.3,Campina Grande,PB,approved,false,false
+btx0017,cust115,2026-05-10 08:13:10,230.00,Loja M,purchase,card,dev115,198.51.100.8,Florianópolis,SC,approved,false,false
+btx0018,cust116,2026-05-10 08:13:55,12000.00,Loja N,transfer,bank_app,dev116,203.0.113.4,Brasília,DF,approved,true,true
+btx0019,cust117,2026-05-10 08:14:30,1.50,Micro V,purchase,card,dev117,10.1.1.5,Manaus,AM,declined,false,false
+btx0020,cust118,2026-05-10 08:15:05,60.00,Loja O,purchase,card,dev118,198.51.100.9,Vitória,ES,approved,false,false
+btx0021,cust119,2026-05-10 08:15:35,60.00,Loja O,purchase,card,dev118,198.51.100.9,Vitória,ES,approved,false,false
+btx0022,cust120,2026-05-10 08:16:10,300.00,Loja P,purchase,card,dev120,192.0.2.5,João Pessoa,PB,approved,false,false
+btx0023,cust121,2026-05-10 08:16:50,300.00,Loja P,purchase,card,dev120,192.0.2.5,João Pessoa,PB,approved,false,false
+btx0024,cust122,2026-05-10 08:17:20,12.00,Cafe C,purchase,card,dev122,203.0.113.5,São José dos Campos,SP,approved,false,false
+btx0025,cust123,2026-05-10 08:17:50,500.00,Loja T,purchase,card,dev123,10.0.0.4,São Paulo,SP,approved,false,false
+btx0026,cust124,2026-05-10 08:18:15,7.50,Kiosk Y,purchase,cash,dev124,198.51.100.10,Cuiabá,MT,approved,false,false
+btx0027,cust125,2026-05-10 08:18:45,15.00,Cafe B,purchase,card,dev125,192.168.10.4,Sorocaba,SP,approved,false,false
+btx0028,cust126,2026-05-10 08:19:20,2500.00,Loja V,transfer,bank_app,dev126,203.0.113.6,Recife,PE,approved,true,true
+btx0029,cust127,2026-05-10 08:19:55,2.00,Kiosk Z,purchase,cash,dev127,198.51.100.11,Campina Grande,PB,approved,false,false
+btx0030,cust128,2026-05-10 08:20:30,85.00,Loja Z,purchase,card,dev128,200.100.50.11,Campinas,SP,approved,false,false
+btx0031,cust129,2026-05-10 08:21:05,85.00,Loja Z,purchase,card,dev128,200.100.50.11,Campinas,SP,approved,false,false
+btx0032,cust130,2026-05-10 08:21:40,600.00,Loja AA,purchase,card,dev130,203.0.113.7,Fortaleza,CE,approved,false,false
+btx0033,cust131,2026-05-10 08:22:15,120.00,Loja AB,purchase,card,dev131,198.51.100.12,Porto Alegre,RS,approved,false,false
+btx0034,cust132,2026-05-10 08:22:50,15.00,Cafe B,purchase,card,dev101,192.168.10.2,Sorocaba,SP,approved,false,false
+btx0035,cust133,2026-05-10 08:23:25,0.00,Loja AC,purchase,card,dev133,203.0.113.8,Fortaleza,CE,failed,false,false
+btx0036,cust134,2026-05-10 08:24:00,250.00,Loja AD,purchase,card,dev134,198.51.100.13,Curitiba,PR,approved,false,false
+btx0037,cust135,2026-05-10 08:24:35,5.00,Kiosk X,purchase,cash,dev136,203.0.113.9,Campinas,SP,approved,false,false
+btx0038,cust136,2026-05-10 08:25:10,15.00,Cafe D,purchase,card,dev137,192.168.10.5,Sorocaba,SP,approved,false,false
+btx0039,cust137,2026-05-10 08:25:45,4500.00,Loja H,transfer,bank_app,dev138,200.100.50.12,Salvador,BA,approved,true,true
+btx0040,cust138,2026-05-10 08:26:20,60.00,Loja G,purchase,card,dev139,198.51.100.14,Porto Alegre,RS,approved,false,false
+btx0041,cust139,2026-05-10 08:26:55,12.00,Cafe B,purchase,card,dev101,192.168.10.2,Sorocaba,SP,declined,false,false
+btx0042,cust140,2026-05-10 08:27:30,120.00,Loja K,purchase,card,dev140,10.0.0.5,São Paulo,SP,approved,false,false
+btx0043,cust141,2026-05-10 08:28:05,7.50,Kiosk Y,purchase,cash,dev124,198.51.100.10,Cuiabá,MT,approved,false,false
+btx0044,cust142,2026-05-10 08:28:40,250.00,Loja D,purchase,card,dev143,203.0.113.10,Curitiba,PR,approved,false,false
+btx0045,cust143,2026-05-10 08:29:15,75.00,Loja G,purchase,card,dev144,198.51.100.15,Porto Alegre,RS,approved,false,false
+btx0046,cust144,2026-05-10 08:29:50,9999.99,Loja Z,transfer,bank_app,dev145,203.0.113.11,Brasília,DF,approved,true,true
+btx0047,cust145,2026-05-10 08:30:25,5.00,Kiosk Z,purchase,cash,dev127,198.51.100.11,Campina Grande,PB,approved,false,false
+btx0048,cust146,2026-05-10 08:31:00,35.00,Supermercado M,purchase,card,dev115,198.51.100.8,Florianópolis,SC,approved,false,false
+btx0049,cust147,2026-05-10 08:31:35,400.00,Loja P,purchase,card,dev120,192.0.2.5,João Pessoa,PB,approved,false,false
+btx0050,cust148,2026-05-10 08:32:10,2.50,Micro V,purchase,card,dev117,10.1.1.5,Manaus,AM,declined,false,false
+btx0051,cust149,2026-05-10 08:32:45,60.00,Loja O,purchase,card,dev118,198.51.100.9,Vitória,ES,approved,false,false
+btx0052,cust150,2026-05-10 08:33:20,60.00,Loja O,purchase,card,dev118,198.51.100.9,Vitória,ES,approved,false,false
+btx0053,cust151,2026-05-10 08:33:55,300.00,Loja P,purchase,card,dev120,192.0.2.5,João Pessoa,PB,approved,false,false
+btx0055,cust153,2026-05-10 08:35:05,7.50,Cafe E,purchase,cash,dev125,192.168.10.6,Sorocaba,SP,approved,false,false
+btx0056,cust154,2026-05-10 08:35:40,150.00,Loja M,purchase,card,dev115,198.51.100.8,Florianópolis,SC,approved,false,false
+btx0057,cust155,2026-05-10 08:36:15,2500.00,Loja V,transfer,bank_app,dev126,203.0.113.6,Recife,PE,approved,true,true
+btx0058,cust156,2026-05-10 08:36:50,3.00,Kiosk X,purchase,cash,dev136,203.0.113.9,Campinas,SP,approved,false,false
+btx0059,cust157,2026-05-10 08:37:25,45.00,Loja AA,purchase,card,dev145,203.0.113.11,Fortaleza,CE,approved,false,false
+btx0060,cust158,2026-05-10 08:38:00,120.00,Loja AB,purchase,card,dev131,198.51.100.12,Porto Alegre,RS,approved,false,false
+btx0061,cust159,2026-05-10 08:38:35,15.00,Cafe B,purchase,card,dev125,192.168.10.6,Sorocaba,SP,approved,false,false
+btx0062,cust160,2026-05-10 08:39:10,0.00,Loja AF,purchase,card,dev160,10.0.0.6,São Paulo,SP,failed,false,false
+btx0063,cust161,2026-05-10 08:39:45,500.00,Loja T,purchase,card,dev123,10.0.0.4,São Paulo,SP,approved,false,false
+btx0064,cust162,2026-05-10 08:40:20,7.50,Kiosk Y,purchase,cash,dev124,198.51.100.10,Cuiabá,MT,approved,false,false
+btx0065,cust163,2026-05-10 08:40:55,15.00,Cafe B,purchase,card,dev125,192.168.10.6,Sorocaba,SP,approved,false,false
+btx0066,cust164,2026-05-10 08:41:30,600.00,Loja CC,purchase,card,dev128,200.100.50.11,Campinas,SP,approved,false,false
+btx0067,cust165,2026-05-10 08:42:05,85.00,Loja Z,purchase,card,dev128,200.100.50.11,Campinas,SP,approved,false,false
+btx0068,cust166,2026-05-10 08:42:40,1200.00,Loja HH,transfer,bank_app,dev116,203.0.113.4,Belém,PA,approved,true,true
+btx0069,cust167,2026-05-10 08:43:15,0.00,Loja AG,purchase,card,dev167,198.51.100.16,Aracaju,SE,failed,false,false
+btx0070,cust168,2026-05-10 08:43:50,20.00,Loja II,purchase,card,dev122,203.0.113.5,São José dos Campos,SP,approved,false,false
+btx0071,cust169,2026-05-10 08:44:25,3000.00,Loja JJ,transfer,bank_app,dev169,198.51.100.17,Fortaleza,CE,approved,false,true
+btx0073,cust171,2026-05-10 08:45:35,30.00,Cafe G,purchase,cash,dev171,192.168.10.7,Sorocaba,SP,approved,false,false
+btx0074,cust172,2026-05-10 08:46:10,999.00,Loja KK,purchase,card,dev172,10.0.0.7,São Paulo,SP,approved,false,false
+btx0075,cust173,2026-05-10 08:46:45,5.00,Kiosk X,purchase,cash,dev173,203.0.113.14,Campinas,SP,declined,false,false
+btx0076,cust174,2026-05-10 08:47:20,75.00,Loja G,purchase,card,dev174,198.51.100.18,Porto Alegre,RS,approved,false,false
+btx0077,cust175,2026-05-10 08:47:55,15000.00,Loja LL,transfer,bank_app,dev175,203.0.113.15,Salvador,BA,approved,true,true
+btx0078,cust176,2026-05-10 08:48:30,7.50,Kiosk Y,purchase,cash,dev124,198.51.100.10,Cuiabá,MT,approved,false,false
+btx0079,cust177,2026-05-10 08:49:05,0.00,Loja MM,purchase,card,dev177,198.51.100.19,Recife,PE,failed,false,false
+btx0080,cust178,2026-05-10 08:49:40,250.00,Loja D,purchase,card,dev143,203.0.113.10,Curitiba,PR,approved,false,false
+btx0081,cust179,2026-05-10 08:50:15,45.00,Loja AA,purchase,card,dev145,203.0.113.11,Fortaleza,CE,approved,false,false
+btx0082,cust180,2026-05-10 08:50:50,120.00,Loja AB,purchase,card,dev131,198.51.100.12,Porto Alegre,RS,approved,false,false
+btx0083,cust181,2026-05-10 08:51:25,15.00,Cafe B,purchase,card,dev125,192.168.10.6,Sorocaba,SP,approved,false,false
+btx0084,cust182,2026-05-10 08:52:00,2.00,Kiosk Z,purchase,cash,dev127,198.51.100.11,Campina Grande,PB,approved,false,false
+btx0085,cust183,2026-05-10 08:52:35,300.00,Loja P,purchase,card,dev120,192.0.2.5,João Pessoa,PB,approved,false,false
+btx0086,cust184,2026-05-10 08:53:10,100.00,Loja NN,purchase,card,dev184,203.0.113.16,Salvador,BA,approved,false,false
+btx0087,cust185,2026-05-10 08:53:45,0.00,Cafe H,purchase,cash,dev185,192.168.10.8,Sorocaba,SP,failed,false,false
+btx0088,cust186,2026-05-10 08:54:20,600.00,Loja CC,purchase,card,dev128,200.100.50.11,Campinas,SP,approved,false,false
+btx0089,cust187,2026-05-10 08:54:55,85.00,Loja Z,purchase,card,dev128,200.100.50.11,Campinas,SP,approved,false,false
+btx0090,cust188,2026-05-10 08:55:30,0.00,Loja OO,purchase,card,dev188,203.0.113.17,Fortaleza,CE,failed,false,false
+btx0091,cust189,2026-05-10 08:56:05,1200.00,Loja HH,transfer,bank_app,dev116,203.0.113.4,Belém,PA,approved,true,true
+btx0092,cust190,2026-05-10 08:56:40,5.00,Kiosk X,purchase,cash,dev173,203.0.113.14,Campinas,SP,approved,false,false
+btx0093,cust191,2026-05-10 08:57:15,20.00,Loja II,purchase,card,dev122,203.0.113.5,São José dos Campos,SP,approved,false,false
+btx0094,cust192,2026-05-10 08:57:50,3000.00,Loja JJ,transfer,bank_app,dev169,198.51.100.17,Fortaleza,CE,approved,false,true
+btx0095,cust193,2026-05-10 08:58:25,15.00,Cafe G,purchase,cash,dev171,192.168.10.7,Sorocaba,SP,approved,false,false
+btx0096,cust194,2026-05-10 08:59:00,0.00,Loja PP,purchase,card,dev194,198.51.100.20,Recife,PE,failed,false,false
+btx0097,cust195,2026-05-10 08:59:35,2500.00,Loja V,transfer,bank_app,dev126,203.0.113.6,Recife,PE,approved,true,true
+btx0098,cust196,2026-05-10 09:00:10,15.00,Cafe B,purchase,card,dev125,192.168.10.6,Sorocaba,SP,approved,false,false
+btx0099,cust197,2026-05-10 09:00:45,45.00,Loja AA,purchase,card,dev145,203.0.113.11,Fortaleza,CE,approved,false,false
+btx0100,cust198,2026-05-10 09:01:20,120.00,Loja AB,purchase,card,dev131,198.51.100.12,Porto Alegre,RS,approved,false,false
+btx0101,cust199,2026-05-10 09:01:55,15.00,Cafe B,purchase,card,dev125,192.168.10.6,Sorocaba,SP,approved,false,false
+btx0102,cust200,2026-05-10 09:02:30,2.00,Kiosk Z,purchase,cash,dev127,198.51.100.11,Campina Grande,PB,approved,false,false
+btx0103,cust201,2026-05-10 09:03:05,700.00,Loja QQ,purchase,card,dev201,203.0.113.18,Curitiba,PR,approved,false,false
+btx0104,cust202,2026-05-10 09:03:40,0.00,Loja RR,purchase,card,dev202,10.0.0.8,São Paulo,SP,failed,false,false
+btx0105,cust203,2026-05-10 09:04:15,999.00,Loja KK,purchase,card,dev172,10.0.0.7,São Paulo,SP,approved,false,false
+btx0106,cust204,2026-05-10 09:04:50,5.00,Kiosk X,purchase,cash,dev173,203.0.113.14,Campinas,SP,approved,false,false
+btx0107,cust205,2026-05-10 09:05:25,250.00,Loja D,purchase,card,dev143,203.0.113.10,Curitiba,PR,approved,false,false
+btx0108,cust206,2026-05-10 09:06:00,0.00,Loja SS,purchase,card,dev206,198.51.100.21,Recife,PE,failed,false,false
+btx0109,cust207,2026-05-10 09:06:35,35.00,Supermercado M,purchase,card,dev115,198.51.100.8,Florianópolis,SC,approved,false,false
+btx0110,cust208,2026-05-10 09:07:10,400.00,Loja P,purchase,card,dev120,192.0.2.5,João Pessoa,PB,approved,false,false
+btx0111,cust209,2026-05-10 09:07:45,2.50,Micro V,purchase,card,dev117,10.1.1.5,Manaus,AM,declined,false,false
+btx0112,cust210,2026-05-10 09:08:20,60.00,Loja O,purchase,card,dev118,198.51.100.9,Vitória,ES,approved,false,false
+btx0113,cust211,2026-05-10 09:08:55,60.00,Loja O,purchase,card,dev118,198.51.100.9,Vitória,ES,approved,false,false
+btx0114,cust212,2026-05-10 09:09:30,300.00,Loja P,purchase,card,dev120,192.0.2.5,João Pessoa,PB,approved,false,false
+btx0115,cust213,2026-05-10 09:10:05,0.00,Loja TT,purchase,card,dev213,203.0.113.19,Campinas,SP,failed,false,false
+btx0116,cust214,2026-05-10 09:10:40,7.50,Cafe E,purchase,cash,dev125,192.168.10.6,Sorocaba,SP,approved,false,false
+btx0117,cust215,2026-05-10 09:11:15,150.00,Loja M,purchase,card,dev115,198.51.100.8,Florianópolis,SC,approved,false,false
+btx0118,cust216,2026-05-10 09:11:50,2500.00,Loja V,transfer,bank_app,dev126,203.0.113.6,Recife,PE,approved,true,true
+btx0119,cust217,2026-05-10 09:12:25,3.00,Kiosk X,purchase,cash,dev136,203.0.113.9,Campinas,SP,approved,false,false
+btx0120,cust218,2026-05-10 09:13:00,45.00,Loja AA,purchase,card,dev145,203.0.113.11,Fortaleza,CE,approved,false,false
+btx0121,cust219,2026-05-10 09:13:35,120.00,Loja AB,purchase,card,dev131,198.51.100.12,Porto Alegre,RS,approved,false,false
+btx0122,cust220,2026-05-10 09:14:10,15.00,Cafe B,purchase,card,dev125,192.168.10.6,Sorocaba,SP,approved,false,false
+btx0123,cust221,2026-05-10 09:14:45,2.00,Kiosk Z,purchase,cash,dev127,198.51.100.11,Campina Grande,PB,approved,false,false
+btx0124,cust222,2026-05-10 09:15:20,300.00,Loja P,purchase,card,dev120,192.0.2.5,João Pessoa,PB,approved,false,false
+btx0125,cust223,2026-05-10 09:15:55,10000.00,Loja UU,transfer,bank_app,dev223,203.0.113.20,Salvador,BA,approved,true,true
+btx0126,cust224,2026-05-10 09:16:30,0.00,Loja VV,purchase,card,dev224,198.51.100.22,Recife,PE,failed,false,false
+btx0127,cust225,2026-05-10 09:17:05,15.00,Cafe B,purchase,card,dev125,192.168.10.6,Sorocaba,SP,approved,false,false
+btx0128,cust226,2026-05-10 09:17:40,85.00,Loja Z,purchase,card,dev128,200.100.50.11,Campinas,SP,approved,false,false
+btx0129,cust227,2026-05-10 09:18:15,600.00,Loja CC,purchase,card,dev128,200.100.50.11,Campinas,SP,approved,false,false
+btx0130,cust228,2026-05-10 09:18:50,0.00,Loja WW,purchase,card,dev228,203.0.113.21,Fortaleza,CE,failed,false,false
+btx0131,cust229,2026-05-10 09:19:25,1200.00,Loja HH,transfer,bank_app,dev116,203.0.113.4,Belém,PA,approved,true,true
+btx0132,cust230,2026-05-10 09:20:00,5.00,Kiosk X,purchase,cash,dev173,203.0.113.14,Campinas,SP,approved,false,false
+btx0133,cust231,2026-05-10 09:20:35,20.00,Loja II,purchase,card,dev122,203.0.113.5,São José dos Campos,SP,approved,false,false
+btx0134,cust232,2026-05-10 09:21:10,3000.00,Loja JJ,transfer,bank_app,dev169,198.51.100.17,Fortaleza,CE,approved,false,true
+btx0135,cust233,2026-05-10 09:21:45,0.00,Loja XX,purchase,card,dev233,198.51.100.23,Recife,PE,failed,false,false
+btx0136,cust234,2026-05-10 09:22:20,15.00,Cafe G,purchase,cash,dev171,192.168.10.7,Sorocaba,SP,approved,false,false
+btx0137,cust235,2026-05-10 09:22:55,999.00,Loja KK,purchase,card,dev172,10.0.0.7,São Paulo,SP,approved,false,false
+btx0138,cust236,2026-05-10 09:23:30,5.00,Kiosk X,purchase,cash,dev173,203.0.113.14,Campinas,SP,approved,false,false
+btx0139,cust237,2026-05-10 09:24:05,75.00,Loja G,purchase,card,dev174,198.51.100.18,Porto Alegre,RS,approved,false,false
+btx0140,cust238,2026-05-10 09:24:40,15000.00,Loja LL,transfer,bank_app,dev175,203.0.113.15,Salvador,BA,approved,true,true
+btx0141,cust239,2026-05-10 09:25:15,7.50,Kiosk Y,purchase,cash,dev124,198.51.100.10,Cuiabá,MT,approved,false,false
+btx0142,cust240,2026-05-10 09:25:50,0.00,Loja YY,purchase,card,dev240,203.0.113.22,Fortaleza,CE,failed,false,false
+btx0143,cust241,2026-05-10 09:26:25,250.00,Loja D,purchase,card,dev143,203.0.113.10,Curitiba,PR,approved,false,false
+btx0144,cust242,2026-05-10 09:27:00,45.00,Loja AA,purchase,card,dev145,203.0.113.11,Fortaleza,CE,approved,false,false
+btx0145,cust243,2026-05-10 09:27:35,120.00,Loja AB,purchase,card,dev131,198.51.100.12,Porto Alegre,RS,approved,false,false
+btx0146,cust244,2026-05-10 09:28:10,15.00,Cafe B,purchase,card,dev125,192.168.10.6,Sorocaba,SP,approved,false,false
+btx0147,cust245,2026-05-10 09:28:45,2.00,Kiosk Z,purchase,cash,dev127,198.51.100.11,Campina Grande,PB,approved,false,false
+btx0148,cust246,2026-05-10 09:29:20,300.00,Loja P,purchase,card,dev120,192.0.2.5,João Pessoa,PB,approved,false,false
+btx0149,cust247,2026-05-10 09:29:55,99999.99,Loja Z,transfer,bank_app,dev249,203.0.113.23,Brasília,DF,approved,true,true
