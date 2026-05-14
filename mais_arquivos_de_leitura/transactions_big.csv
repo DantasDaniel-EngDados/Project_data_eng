@@ -144,3 +144,5 @@ btx0146,cust244,2026-05-10 09:28:10,15.00,Cafe B,purchase,card,dev125,192.168.10
 btx0147,cust245,2026-05-10 09:28:45,2.00,Kiosk Z,purchase,cash,dev127,198.51.100.11,Campina Grande,PB,approved,false,false
 btx0148,cust246,2026-05-10 09:29:20,300.00,Loja P,purchase,card,dev120,192.0.2.5,João Pessoa,PB,approved,false,false
 btx0149,cust247,2026-05-10 09:29:55,99999.99,Loja Z,transfer,bank_app,dev249,203.0.113.23,Brasília,DF,approved,true,true
+btx0012,,2026-05-10 08:10:10,9.99,App Store,in-app,card,dev110,198.51.100.7,Recife,PE,declined,false,true
+btx0054,cust152,2026-05-10 08:34:30,0.00,Loja AE,purchase,card,,203.0.113.12,Recife,PE,failed,false,false

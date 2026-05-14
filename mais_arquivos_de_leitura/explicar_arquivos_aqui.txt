@@ -1,0 +1,2 @@
+Esses arquivos são para serem copiados em leituras para teste.
+Por exemplo primeiro processar os dados do .CSV já existente e depois colar esses em leituras para ver o comportamento das tabelas.

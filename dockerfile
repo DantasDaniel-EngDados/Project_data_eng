@@ -12,9 +12,10 @@ RUN mkdir -p /mnt/leituras && \
     
 COPY ./sql/ddl/01_raw_transactions.sql /opt/sql
 COPY ./sql/ddl/02_copy.sql /opt/sql
+COPY ./sql/ddl/03_truncate_transactions_stage.sql /opt/sql
+COPY ./sql/ddl/04_copy_transactions_stage.sql /opt/sql
 COPY ./sql/clean_transactions.sql /opt/sql
 COPY ./sql/fraud_rules.sql /opt/sql
 
 USER airflow
 
-RUN pip install matplotlib pandas

@@ -16,3 +16,20 @@ CREATE TABLE IF NOT EXISTS raw.transactions (
     has_chargeback        BOOLEAN,
     is_international      BOOLEAN
 );
+
+CREATE TABLE IF NOT EXISTS raw.transactions_stage (
+    transaction_id        TEXT,
+    customer_id           TEXT,
+    transaction_datetime  TEXT,
+    amount                TEXT,
+    merchant              TEXT,
+    transaction_type      TEXT,
+    channel               TEXT,
+    device_id             TEXT,
+    ip_address            TEXT,
+    city                  TEXT,
+    state                 TEXT,
+    status                TEXT,
+    has_chargeback        TEXT,
+    is_international      TEXT
+);
