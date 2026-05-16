@@ -4,12 +4,15 @@ O fluxo principal começa com a chegada de arquivos brutos em CSV, que são carr
 --------------------------------
 
 Sistema Operacional:
+
     Windows
 
 Usando venv:
+
     .venv\Scripts\Activate.ps1
 
 Versão Python:
+
     Python version 3.10.0
 
 -------------------------------
@@ -21,6 +24,7 @@ Para iniciar o terraform:
         terraform apply
 
 Para destruir o terraform:
+
     terraform destroy
 
 Para iniciar o airflow:
@@ -31,12 +35,15 @@ Para iniciar o airflow:
         docker-compose up -d
 
 Para verificar o processed_transactions.txt na pasta /tmp/:
-    docker exec -it airflow-airflow-worker-1 sh -c "rm /tmp/processed_transactions.txt" 
+
+     docker exec -it airflow-airflow-worker-1 ls -la /tmp/
 
 Para apagar o Processed_transactions.txt da pasta /tmp/:
-    docker exec -it airflow-airflow-worker-1 ls -la /tmp/
+
+    docker exec -it airflow-airflow-worker-1 sh -c "rm /tmp/processed_transactions.txt"
 
 Comandos para usar no venv: #OBS: Pode faltar algum comando ou ter mais que o necessário dependendo da máquina, mas tentei se o mais completo possível.
+
     pip install apache-airflow==2.10.0
     pip install --upgrade pip setuptools wheel
     pip install apache-airflow apache-airflow-providers-postgres
@@ -44,6 +51,7 @@ Comandos para usar no venv: #OBS: Pode faltar algum comando ou ter mais que o ne
 -----------------------------------
 
 Arquivos a serem criados: #Preencher conforme estabeleceu as informações
+
     /terraform/terraform.tfvars
         postgres_password = ""
         postgres_user     = ""
@@ -81,6 +89,7 @@ Arquivos a serem criados: #Preencher conforme estabeleceu as informações
         }
 
     /airflow/.env: #Preencher conforme estabeleceu as informações
+
         POSTGRES_HOST=
         POSTGRES_PORT=
         POSTGRES_USER=
@@ -96,6 +105,7 @@ Arquivos a serem criados: #Preencher conforme estabeleceu as informações
         AIRFLOW__WEBSERVER__SECRET_KEY=
     
     /airflow/DAGs/configPy.py: #Preencher conforme estabeleceu as informações
+
         dbname=
         user=
         password=
@@ -104,6 +114,7 @@ Arquivos a serem criados: #Preencher conforme estabeleceu as informações
 
 Caso seja preciso estabelecer conexão do airflow com o banco de dados postgres criado pelo terraform:
     No UI do airflow:
+
         Admin -> Connections:
             conn_id: tente usar o => postgres_default
             #Não encontrei comandos para verificar isso via CMD que funcionaram
@@ -246,6 +257,7 @@ Objetivo: mostrar a qualidade da carga e o efeito da limpeza.
     CROSS JOIN trusted_stats t;
 
 Gráfico extraido do Power BI:
+
     /PDF/:
 
 OBS: Indico sempre verificar as informações, comandos e links aqui escritos. Também pode ser que contenha pontos de melhoria, verificar e validar é recomendado. Alguns arquivos são salvos na pasta /tmp no container, eles podem ser perder se o docker for reiniciado.
