@@ -246,5 +246,6 @@ Objetivo: mostrar a qualidade da carga e o efeito da limpeza.
     CROSS JOIN trusted_stats t;
 
 Gráfico extraido do Power BI:
+    /PDF/:
 
 OBS: Indico sempre verificar as informações, comandos e links aqui escritos. Também pode ser que contenha pontos de melhoria, verificar e validar é recomendado. Alguns arquivos são salvos na pasta /tmp no container, eles podem ser perder se o docker for reiniciado.
