@@ -108,4 +108,143 @@ Caso seja preciso estabelecer conexão do airflow com o banco de dados postgres 
             conn_id: tente usar o => postgres_default
             #Não encontrei comandos para verificar isso via CMD que funcionaram
 
+-------------------------------
+
+Views para rodar diretamente no SQL: #No meu caso uso o Dbeaver.
+
+View 1:
+analytics.vw_fraud_transactions_detail
+Objetivo: entregar uma visão detalhada, linha a linha, pronta para tabela no Power BI.
+
+    CREATE SCHEMA IF NOT EXISTS analytics;
+
+    CREATE OR REPLACE VIEW analytics.vw_fraud_transactions_detail AS
+    SELECT
+        fs.transaction_id,
+        fs.customer_id,
+        fs.transaction_datetime,
+        DATE(fs.transaction_datetime) AS transaction_date,
+        EXTRACT(HOUR FROM fs.transaction_datetime) AS transaction_hour,
+        fs.amount,
+        fs.merchant,
+        fs.transaction_type,
+        fs.channel,
+        fs.device_id,
+        fs.ip_address,
+        fs.city,
+        fs.state,
+        fs.status,
+        fs.has_chargeback,
+        fs.is_international,
+        fs.rule_chargeback,
+        fs.rule_international,
+        fs.rule_high_amount,
+        fs.rule_shared_device,
+        fs.rule_velocity_5min,
+        fs.risk_score,
+        fs.risk_level,
+        CASE
+            WHEN fs.risk_level = 'high' THEN 'High Risk'
+            WHEN fs.risk_level = 'medium' THEN 'Medium Risk'
+            ELSE 'Low Risk'
+        END AS risk_label,
+        CASE
+            WHEN fs.has_chargeback = true THEN 'Chargeback'
+            WHEN fs.rule_high_amount = true THEN 'High Amount'
+            WHEN fs.rule_shared_device = true THEN 'Shared Device'
+            WHEN fs.rule_velocity_5min = true THEN 'Velocity'
+            WHEN fs.rule_international = true THEN 'International'
+            ELSE 'No Strong Signal'
+        END AS primary_signal
+    FROM analytics.fraud_signals fs;
+
+View 2:
+analytics.vw_fraud_summary
+Objetivo: entregar uma visão agregada para KPIs e gráficos.
+
+    CREATE SCHEMA IF NOT EXISTS analytics;
+
+    CREATE OR REPLACE VIEW analytics.vw_fraud_summary AS
+    SELECT
+        DATE(transaction_datetime) AS transaction_date,
+        channel,
+        state,
+        status,
+        risk_level,
+        COUNT(*) AS total_transactions,
+        SUM(amount) AS total_amount,
+        SUM(CASE WHEN has_chargeback = true THEN 1 ELSE 0 END) AS chargeback_count,
+        SUM(CASE WHEN has_chargeback = true THEN amount ELSE 0 END) AS chargeback_amount,
+        SUM(CASE WHEN is_international = true THEN 1 ELSE 0 END) AS international_count,
+        SUM(CASE WHEN rule_high_amount = true THEN 1 ELSE 0 END) AS high_amount_count,
+        SUM(CASE WHEN rule_shared_device = true THEN 1 ELSE 0 END) AS shared_device_count,
+        SUM(CASE WHEN rule_velocity_5min = true THEN 1 ELSE 0 END) AS velocity_count,
+        AVG(risk_score) AS avg_risk_score,
+        ROUND(
+            100.0 * SUM(CASE WHEN has_chargeback = true THEN 1 ELSE 0 END) / NULLIF(COUNT(*), 0),
+            2
+        ) AS chargeback_rate_pct,
+        ROUND(
+            100.0 * SUM(CASE WHEN risk_level = 'high' THEN 1 ELSE 0 END) / NULLIF(COUNT(*), 0),
+            2
+        ) AS high_risk_rate_pct
+    FROM analytics.fraud_signals
+    GROUP BY
+        DATE(transaction_datetime),
+        channel,
+        state,
+        status,
+        risk_level;
+
+
+View 3:
+analytics.vw_data_quality_summary
+Objetivo: mostrar a qualidade da carga e o efeito da limpeza.
+
+    CREATE SCHEMA IF NOT EXISTS analytics;
+
+    CREATE OR REPLACE VIEW analytics.vw_data_quality_summary AS
+    WITH stage_stats AS (
+        SELECT
+            COUNT(*) AS stage_total_rows,
+            SUM(CASE WHEN NULLIF(transaction_id, '') IS NULL THEN 1 ELSE 0 END) AS null_transaction_id,
+            SUM(CASE WHEN NULLIF(customer_id, '') IS NULL THEN 1 ELSE 0 END) AS null_customer_id,
+            SUM(CASE WHEN NULLIF(transaction_datetime, '') IS NULL THEN 1 ELSE 0 END) AS null_transaction_datetime,
+            SUM(CASE WHEN NULLIF(amount, '') IS NULL THEN 1 ELSE 0 END) AS null_amount,
+            SUM(CASE WHEN NULLIF(device_id, '') IS NULL THEN 1 ELSE 0 END) AS null_device_id,
+            SUM(CASE WHEN NULLIF(status, '') IS NULL THEN 1 ELSE 0 END) AS null_status
+        FROM raw.transactions_stage
+    ),
+    raw_stats AS (
+        SELECT
+            COUNT(*) AS raw_total_rows,
+            COUNT(DISTINCT transaction_id) AS raw_distinct_transactions,
+            SUM(CASE WHEN has_chargeback = true THEN 1 ELSE 0 END) AS raw_chargeback_rows
+        FROM raw.transactions
+    ),
+    trusted_stats AS (
+        SELECT
+            COUNT(*) AS trusted_total_rows
+        FROM trusted.transactions_clean
+    )
+    SELECT
+        s.stage_total_rows,
+        r.raw_total_rows,
+        t.trusted_total_rows,
+        r.raw_distinct_transactions,
+        r.raw_chargeback_rows,
+        s.null_transaction_id,
+        s.null_customer_id,
+        s.null_transaction_datetime,
+        s.null_amount,
+        s.null_device_id,
+        s.null_status,
+        (s.stage_total_rows - r.raw_total_rows) AS rows_not_loaded_to_raw,
+        (r.raw_total_rows - t.trusted_total_rows) AS rows_not_promoted_to_trusted
+    FROM stage_stats s
+    CROSS JOIN raw_stats r
+    CROSS JOIN trusted_stats t;
+
+Gráfico extraido do Power BI:
+
 OBS: Indico sempre verificar as informações, comandos e links aqui escritos. Também pode ser que contenha pontos de melhoria, verificar e validar é recomendado. Alguns arquivos são salvos na pasta /tmp no container, eles podem ser perder se o docker for reiniciado.
